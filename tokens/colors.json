@@ -1,0 +1,12 @@
+{
+  "surface": {
+    "darkPrimary": "#1B2632",
+    "darkSecondary": "#2C3B4D",
+    "lightPrimary": "#EEE9DF",
+    "lightSecondary": "#C9C1B1"
+  },
+  "accent": {
+    "primary": "#FFB162",
+    "destructive": "#A35139"
+  }
+}

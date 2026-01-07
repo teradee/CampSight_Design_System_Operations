@@ -1,0 +1,16 @@
+{
+  "fontFamily": "Inter Variable (or similar variable sans)",
+  "sizesPx": {
+    "titleLg": 22,
+    "title": 20,
+    "section": 15,
+    "body": 14,
+    "meta": 12,
+    "micro": 11
+  },
+  "weights": {
+    "regular": 400,
+    "medium": 500,
+    "semibold": 600
+  }
+}
